@@ -1,0 +1,15 @@
+Introducing gemini-agent-tos-guardian — TOS compliance skill for autonomous AI agents on Google Gemini.
+
+Google is the ONLY major provider with explicit agentic AI clauses requiring human oversight. Your agents need to know this.
+
+8 rules. Free vs paid tier data handling. Regional restrictions. Safety filter compliance.
+
+Self-check protocol. Audit logging. Graceful degradation.
+
+Open source. Apache 2.0.
+
+https://github.com/cdtodosi-bit/gemini-agent-tos-guardian
+
+Built for the community. Not affiliated with Google.
+
+#Gemini #GoogleAI #AgentSkills #AI #OpenSource
